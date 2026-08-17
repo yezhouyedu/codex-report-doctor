@@ -1,4 +1,4 @@
 interface:
   display_name: "Codex Report Doctor"
   short_description: "Turn statistical output into defensible research arguments."
-  default_prompt: "Use $codex-report-doctor to audit this data-analysis report against the available code and results, then rewrite it around defensible research decisions."
+  default_prompt: "Use $codex-report-doctor to draft or revise this data-analysis text around defensible research decisions grounded in the available evidence."
